@@ -7,9 +7,9 @@
   "author": "yJader@mba <yjader@foxmial.com>",
   "license": "MIT",
   "scripts": {
-    "docs:build": "vuepress build docs --clean-cache --clean-temp",
-    "docs:dev": "vuepress dev docs",
-    "docs:dev-clean": "vuepress dev docs --clean-cache --clean-temp",
+    "docs:build": "vuepress build docs --cache docs/.vuepress/.cache/build --temp docs/.vuepress/.temp/build --clean-cache --clean-temp",
+    "docs:dev": "vuepress dev docs --cache docs/.vuepress/.cache/dev --temp docs/.vuepress/.temp/dev",
+    "docs:dev-clean": "vuepress dev docs --cache docs/.vuepress/.cache/dev --temp docs/.vuepress/.temp/dev --clean-cache --clean-temp",
     "docs:preview": "http-server docs/.vuepress/dist",
     "vp-update": "pnpm dlx vp-update"
   },
