@@ -53,7 +53,7 @@ export default defineThemeConfig({
     name: '亦瑾',
     description: '走在未知的道路上</br>不许停也不能回头',
     circle: true,
-    location: 'Amphoreus',
+    location: 'Terra Incognita',
     // organization: '',
   },
 
