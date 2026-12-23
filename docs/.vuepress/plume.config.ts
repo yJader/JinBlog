@@ -18,7 +18,8 @@ import collections from './collections'
  * @see https://theme-plume.vuejs.press/config/theme/
  */
 export default defineThemeConfig({
-  logo: '/jade_light.svg',
+  logo: '/jade.svg',
+  logoDark: '/jade_light.svg',
 
   appearance: true,  // 默认为用户配色(浅色/深色)
 
