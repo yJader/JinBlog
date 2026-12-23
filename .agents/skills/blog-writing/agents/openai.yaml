@@ -1,0 +1,4 @@
+interface:
+  display_name: "JinBlog blog writing"
+  short_description: "按站点格式与作者偏好起草和润色博客文章"
+  default_prompt: "使用 $blog-writing 按 JinBlog 格式与作者偏好起草或润色这篇文章。"
