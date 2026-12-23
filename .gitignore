@@ -19,3 +19,4 @@ docs/.vuepress/dist
 
 # build
 site/
+/.agents/skills/document-writing
