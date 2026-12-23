@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 474" width="760" height="474" role="img" aria-label="mini-trellis 开关对照总体结果：单次平均总 Token 与耗时横向柱状图">
+<rect x="0.5" y="0.5" width="759" height="473" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+<style>text { font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', sans-serif; }</style>
+<text x="24" y="36" font-size="16" font-weight="700" fill="#0f172a">总体对照：单次任务平均总 Token 与耗时</text>
+<text x="24" y="56" font-size="12" fill="#64748b">每组为 3 道题 × 2 次重复共 6 次运行的均值；变化率按组内累计值计算</text>
+<rect x="24" y="69" width="12" height="12" rx="3" fill="#94a3b8"/>
+<text x="42" y="79" font-size="12" fill="#334155">关闭 mini-trellis</text>
+<rect x="164" y="69" width="12" height="12" rx="3" fill="#2563eb"/>
+<text x="182" y="79" font-size="12" fill="#334155">开启 mini-trellis</text>
+<line x1="24" y1="92" x2="736" y2="92" stroke="#f1f5f9" stroke-width="1"/>
+<text x="24" y="116" font-size="13.5" font-weight="600" fill="#1e293b">单次平均总 Token（含缓存命中输入）</text>
+<line x1="136.0" y1="130" x2="136.0" y2="254" stroke="#cbd5e1" stroke-width="1"/>
+<text x="136.0" y="270" text-anchor="middle" font-size="11" fill="#64748b">0</text>
+<line x1="228.4" y1="130" x2="228.4" y2="254" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="228.4" y="270" text-anchor="middle" font-size="11" fill="#64748b">100k</text>
+<line x1="320.8" y1="130" x2="320.8" y2="254" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="320.8" y="270" text-anchor="middle" font-size="11" fill="#64748b">200k</text>
+<line x1="413.2" y1="130" x2="413.2" y2="254" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="413.2" y="270" text-anchor="middle" font-size="11" fill="#64748b">300k</text>
+<line x1="505.6" y1="130" x2="505.6" y2="254" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="505.6" y="270" text-anchor="middle" font-size="11" fill="#64748b">400k</text>
+<line x1="598.0" y1="130" x2="598.0" y2="254" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="598.0" y="270" text-anchor="middle" font-size="11" fill="#64748b">500k</text>
+<text x="124" y="150" text-anchor="end" font-size="13" font-weight="600" fill="#0f172a">DSH</text>
+<text x="124" y="167" text-anchor="end" font-size="11" fill="#64748b">DeepSeek Flash</text>
+<rect x="136" y="133" width="445.3" height="21" rx="4" fill="#94a3b8"/>
+<text x="588.3" y="148" font-size="12" font-weight="500" fill="#475569">481.9k</text>
+<rect x="136" y="159" width="178.5" height="21" rx="4" fill="#2563eb"/>
+<text x="321.5" y="174" font-size="12" font-weight="600" fill="#1d4ed8">193.2k</text>
+<rect x="664" y="145" width="72" height="24" rx="12" fill="#dcfce7"/>
+<text x="700" y="161" text-anchor="middle" font-size="12" font-weight="700" fill="#15803d">−59.9%</text>
+<text x="124" y="216" text-anchor="end" font-size="13" font-weight="600" fill="#0f172a">Sol</text>
+<text x="124" y="233" text-anchor="end" font-size="11" fill="#64748b">GPT-6.2</text>
+<rect x="136" y="199" width="320.6" height="21" rx="4" fill="#94a3b8"/>
+<text x="463.6" y="214" font-size="12" font-weight="500" fill="#475569">347.0k</text>
+<rect x="136" y="225" width="249.4" height="21" rx="4" fill="#2563eb"/>
+<text x="392.4" y="240" font-size="12" font-weight="600" fill="#1d4ed8">269.9k</text>
+<rect x="664" y="211" width="72" height="24" rx="12" fill="#dcfce7"/>
+<text x="700" y="227" text-anchor="middle" font-size="12" font-weight="700" fill="#15803d">−22.2%</text>
+<line x1="24" y1="278" x2="736" y2="278" stroke="#f1f5f9" stroke-width="1"/>
+<text x="24" y="302" font-size="13.5" font-weight="600" fill="#1e293b">单次平均端到端耗时（秒）</text>
+<line x1="136.0" y1="316" x2="136.0" y2="440" stroke="#cbd5e1" stroke-width="1"/>
+<text x="136.0" y="456" text-anchor="middle" font-size="11" fill="#64748b">0s</text>
+<line x1="228.4" y1="316" x2="228.4" y2="440" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="228.4" y="456" text-anchor="middle" font-size="11" fill="#64748b">30s</text>
+<line x1="320.8" y1="316" x2="320.8" y2="440" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="320.8" y="456" text-anchor="middle" font-size="11" fill="#64748b">60s</text>
+<line x1="413.2" y1="316" x2="413.2" y2="440" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="413.2" y="456" text-anchor="middle" font-size="11" fill="#64748b">90s</text>
+<line x1="505.6" y1="316" x2="505.6" y2="440" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="505.6" y="456" text-anchor="middle" font-size="11" fill="#64748b">120s</text>
+<line x1="598.0" y1="316" x2="598.0" y2="440" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="598.0" y="456" text-anchor="middle" font-size="11" fill="#64748b">150s</text>
+<text x="124" y="336" text-anchor="end" font-size="13" font-weight="600" fill="#0f172a">DSH</text>
+<text x="124" y="353" text-anchor="end" font-size="11" fill="#64748b">DeepSeek Flash</text>
+<rect x="136" y="319" width="402.2" height="21" rx="4" fill="#94a3b8"/>
+<text x="545.2" y="334" font-size="12" font-weight="500" fill="#475569">130.6s</text>
+<rect x="136" y="345" width="295.7" height="21" rx="4" fill="#2563eb"/>
+<text x="438.7" y="360" font-size="12" font-weight="600" fill="#1d4ed8">96.0s</text>
+<rect x="664" y="331" width="72" height="24" rx="12" fill="#dcfce7"/>
+<text x="700" y="347" text-anchor="middle" font-size="12" font-weight="700" fill="#15803d">−26.5%</text>
+<text x="124" y="402" text-anchor="end" font-size="13" font-weight="600" fill="#0f172a">Sol</text>
+<text x="124" y="419" text-anchor="end" font-size="11" fill="#64748b">GPT-6.2</text>
+<rect x="136" y="385" width="366.8" height="21" rx="4" fill="#94a3b8"/>
+<text x="509.8" y="400" font-size="12" font-weight="500" fill="#475569">119.1s</text>
+<rect x="136" y="411" width="393.6" height="21" rx="4" fill="#2563eb"/>
+<text x="536.6" y="426" font-size="12" font-weight="600" fill="#1d4ed8">127.8s</text>
+<rect x="664" y="397" width="72" height="24" rx="12" fill="#fee2e2"/>
+<text x="700" y="413" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">＋7.3%</text>
+</svg>

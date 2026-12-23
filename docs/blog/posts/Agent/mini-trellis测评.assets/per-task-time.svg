@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 598" width="760" height="598" role="img" aria-label="mini-trellis 逐题开关对照：平均耗时横向柱状图">
+<rect x="0.5" y="0.5" width="759" height="597" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+<style>text { font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', sans-serif; }</style>
+<text x="24" y="36" font-size="16" font-weight="700" fill="#0f172a">逐题对照：两次平均端到端耗时（秒）</text>
+<text x="24" y="56" font-size="12" fill="#64748b">每个条形为对应题目 2 次运行的均值，包含推理、工具执行与网络等待</text>
+<rect x="24" y="69" width="12" height="12" rx="3" fill="#94a3b8"/>
+<text x="42" y="79" font-size="12" fill="#334155">关闭 mini-trellis</text>
+<rect x="164" y="69" width="12" height="12" rx="3" fill="#2563eb"/>
+<text x="182" y="79" font-size="12" fill="#334155">开启 mini-trellis</text>
+<line x1="24" y1="92" x2="736" y2="92" stroke="#f1f5f9" stroke-width="1"/>
+<text x="24" y="116" font-size="13.5" font-weight="600" fill="#1e293b">DSH（DeepSeek Flash）</text>
+<line x1="160.0" y1="130" x2="160.0" y2="308" stroke="#cbd5e1" stroke-width="1"/>
+<text x="160.0" y="324" text-anchor="middle" font-size="11" fill="#64748b">0s</text>
+<line x1="268.5" y1="130" x2="268.5" y2="308" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="268.5" y="324" text-anchor="middle" font-size="11" fill="#64748b">60s</text>
+<line x1="377.0" y1="130" x2="377.0" y2="308" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="377.0" y="324" text-anchor="middle" font-size="11" fill="#64748b">120s</text>
+<line x1="485.5" y1="130" x2="485.5" y2="308" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="485.5" y="324" text-anchor="middle" font-size="11" fill="#64748b">180s</text>
+<line x1="594.0" y1="130" x2="594.0" y2="308" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="594.0" y="324" text-anchor="middle" font-size="11" fill="#64748b">240s</text>
+<text x="148" y="161" text-anchor="end" font-size="12.5" font-weight="500" fill="#0f172a">TeXGlot 维护入口</text>
+<rect x="160" y="134" width="366.7" height="20" rx="4" fill="#94a3b8"/>
+<text x="533.7" y="148" font-size="11.5" font-weight="500" fill="#475569">202.8s</text>
+<rect x="160" y="158" width="162.6" height="20" rx="4" fill="#2563eb"/>
+<text x="329.6" y="172" font-size="11.5" font-weight="600" fill="#1d4ed8">89.9s</text>
+<rect x="654" y="144" width="82" height="24" rx="12" fill="#dcfce7"/>
+<text x="695.0" y="160" text-anchor="middle" font-size="11.5" font-weight="700" fill="#15803d">−55.7%</text>
+<text x="148" y="223" text-anchor="end" font-size="12.5" font-weight="500" fill="#0f172a">OOM 历史结案</text>
+<rect x="160" y="196" width="243.0" height="20" rx="4" fill="#94a3b8"/>
+<text x="410.0" y="210" font-size="11.5" font-weight="500" fill="#475569">134.4s</text>
+<rect x="160" y="220" width="46.8" height="20" rx="4" fill="#2563eb"/>
+<text x="213.8" y="234" font-size="11.5" font-weight="600" fill="#1d4ed8">25.9s</text>
+<rect x="654" y="206" width="82" height="24" rx="12" fill="#dcfce7"/>
+<text x="695.0" y="222" text-anchor="middle" font-size="11.5" font-weight="700" fill="#15803d">−80.8%</text>
+<text x="148" y="285" text-anchor="end" font-size="12.5" font-weight="500" fill="#0f172a">Paseo 升级与补丁追溯</text>
+<rect x="160" y="258" width="98.6" height="20" rx="4" fill="#94a3b8"/>
+<text x="265.6" y="272" font-size="11.5" font-weight="500" fill="#475569">54.5s</text>
+<rect x="160" y="282" width="311.4" height="20" rx="4" fill="#2563eb"/>
+<text x="478.4" y="296" font-size="11.5" font-weight="600" fill="#1d4ed8">172.2s</text>
+<rect x="654" y="268" width="82" height="24" rx="12" fill="#fee2e2"/>
+<text x="695.0" y="284" text-anchor="middle" font-size="11.5" font-weight="700" fill="#b91c1c">＋216.0%</text>
+<line x1="24" y1="346" x2="736" y2="346" stroke="#f1f5f9" stroke-width="1"/>
+<text x="24" y="368" font-size="13.5" font-weight="600" fill="#1e293b">Sol（GPT-6.2）</text>
+<line x1="160.0" y1="382" x2="160.0" y2="560" stroke="#cbd5e1" stroke-width="1"/>
+<text x="160.0" y="576" text-anchor="middle" font-size="11" fill="#64748b">0s</text>
+<line x1="268.5" y1="382" x2="268.5" y2="560" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="268.5" y="576" text-anchor="middle" font-size="11" fill="#64748b">60s</text>
+<line x1="377.0" y1="382" x2="377.0" y2="560" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="377.0" y="576" text-anchor="middle" font-size="11" fill="#64748b">120s</text>
+<line x1="485.5" y1="382" x2="485.5" y2="560" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="485.5" y="576" text-anchor="middle" font-size="11" fill="#64748b">180s</text>
+<line x1="594.0" y1="382" x2="594.0" y2="560" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="594.0" y="576" text-anchor="middle" font-size="11" fill="#64748b">240s</text>
+<text x="148" y="413" text-anchor="end" font-size="12.5" font-weight="500" fill="#0f172a">TeXGlot 维护入口</text>
+<rect x="160" y="386" width="282.5" height="20" rx="4" fill="#94a3b8"/>
+<text x="449.5" y="400" font-size="11.5" font-weight="500" fill="#475569">156.2s</text>
+<rect x="160" y="410" width="180.8" height="20" rx="4" fill="#2563eb"/>
+<text x="347.8" y="424" font-size="11.5" font-weight="600" fill="#1d4ed8">100.0s</text>
+<rect x="654" y="396" width="82" height="24" rx="12" fill="#dcfce7"/>
+<text x="695.0" y="412" text-anchor="middle" font-size="11.5" font-weight="700" fill="#15803d">−35.9%</text>
+<text x="148" y="475" text-anchor="end" font-size="12.5" font-weight="500" fill="#0f172a">OOM 历史结案</text>
+<rect x="160" y="448" width="93.1" height="20" rx="4" fill="#94a3b8"/>
+<text x="260.1" y="462" font-size="11.5" font-weight="500" fill="#475569">51.5s</text>
+<rect x="160" y="472" width="204.3" height="20" rx="4" fill="#2563eb"/>
+<text x="371.3" y="486" font-size="11.5" font-weight="600" fill="#1d4ed8">113.0s</text>
+<rect x="654" y="458" width="82" height="24" rx="12" fill="#fee2e2"/>
+<text x="695.0" y="474" text-anchor="middle" font-size="11.5" font-weight="700" fill="#b91c1c">＋119.4%</text>
+<text x="148" y="537" text-anchor="end" font-size="12.5" font-weight="500" fill="#0f172a">Paseo 升级与补丁追溯</text>
+<rect x="160" y="510" width="270.7" height="20" rx="4" fill="#94a3b8"/>
+<text x="437.7" y="524" font-size="11.5" font-weight="500" fill="#475569">149.7s</text>
+<rect x="160" y="534" width="308.1" height="20" rx="4" fill="#2563eb"/>
+<text x="475.1" y="548" font-size="11.5" font-weight="600" fill="#1d4ed8">170.4s</text>
+<rect x="654" y="520" width="82" height="24" rx="12" fill="#fee2e2"/>
+<text x="695.0" y="536" text-anchor="middle" font-size="11.5" font-weight="700" fill="#b91c1c">＋13.8%</text>
+</svg>
