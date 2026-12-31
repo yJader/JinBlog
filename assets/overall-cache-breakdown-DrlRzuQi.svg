@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 304" width="760" height="304" role="img" aria-label="6次累计Token构成横向堆叠柱状图：未缓存输入加输出与缓存命中输入">
+<rect x="0.5" y="0.5" width="759" height="303" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+<style>text { font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', sans-serif; }</style>
+<text x="24" y="36" font-size="16" font-weight="700" fill="#0f172a">6 次累计 Token 构成：未缓存输入＋输出 vs 缓存命中输入</text>
+<text x="24" y="56" font-size="12" fill="#64748b">左段对齐 0 轴便于直接比较未缓存计数量变化，右侧数字为 6 次累计总 Token</text>
+<rect x="24" y="70" width="12" height="12" rx="3" fill="#2563eb"/>
+<text x="42" y="80" font-size="12" fill="#334155">未缓存输入＋输出</text>
+<rect x="164" y="70" width="12" height="12" rx="3" fill="#bfdbfe"/>
+<text x="182" y="80" font-size="12" fill="#334155">缓存命中输入</text>
+<line x1="24" y1="94" x2="736" y2="94" stroke="#f1f5f9" stroke-width="1"/>
+<line x1="104.0" y1="104" x2="104.0" y2="256" stroke="#cbd5e1" stroke-width="1"/>
+<text x="104.0" y="274" text-anchor="middle" font-size="11" fill="#64748b">0</text>
+<line x1="182.7" y1="104" x2="182.7" y2="256" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="182.7" y="274" text-anchor="middle" font-size="11" fill="#64748b">500k</text>
+<line x1="261.3" y1="104" x2="261.3" y2="256" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="261.3" y="274" text-anchor="middle" font-size="11" fill="#64748b">1,000k</text>
+<line x1="340.0" y1="104" x2="340.0" y2="256" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="340.0" y="274" text-anchor="middle" font-size="11" fill="#64748b">1,500k</text>
+<line x1="418.7" y1="104" x2="418.7" y2="256" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="418.7" y="274" text-anchor="middle" font-size="11" fill="#64748b">2,000k</text>
+<line x1="497.3" y1="104" x2="497.3" y2="256" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="497.3" y="274" text-anchor="middle" font-size="11" fill="#64748b">2,500k</text>
+<line x1="576.0" y1="104" x2="576.0" y2="256" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="576.0" y="274" text-anchor="middle" font-size="11" fill="#64748b">3,000k</text>
+<line x1="24" y1="177" x2="736" y2="177" stroke="#f1f5f9" stroke-width="1"/>
+<text x="92" y="125" text-anchor="end" font-size="13" font-weight="500" fill="#475569">DSH 关闭</text>
+<rect x="104" y="109" width="72.9" height="24" rx="3" fill="#2563eb"/>
+<rect x="176.9" y="109" width="382.1" height="24" rx="3" fill="#bfdbfe"/>
+<line x1="176.9" y1="109" x2="176.9" y2="133" stroke="#ffffff" stroke-width="1.5"/>
+<text x="140.4" y="125" text-anchor="middle" font-size="11" font-weight="600" fill="#ffffff">463k</text>
+<text x="367.9" y="125" text-anchor="middle" font-size="11" font-weight="500" fill="#1e3a8a">2,428k</text>
+<text x="565.9" y="125" font-size="12" font-weight="600" fill="#334155">2,891k</text>
+<text x="92" y="159" text-anchor="end" font-size="13" font-weight="600" fill="#0f172a">DSH 开启</text>
+<rect x="104" y="143" width="49.9" height="24" rx="3" fill="#2563eb"/>
+<rect x="153.9" y="143" width="132.4" height="24" rx="3" fill="#bfdbfe"/>
+<line x1="153.9" y1="143" x2="153.9" y2="167" stroke="#ffffff" stroke-width="1.5"/>
+<text x="129.0" y="159" text-anchor="middle" font-size="11" font-weight="600" fill="#ffffff">317k</text>
+<text x="220.2" y="159" text-anchor="middle" font-size="11" font-weight="500" fill="#1e3a8a">842k</text>
+<text x="293.4" y="159" font-size="12" font-weight="600" fill="#334155">1,159k</text>
+<rect x="610" y="143" width="126" height="24" rx="12" fill="#dcfce7"/>
+<text x="673" y="159" text-anchor="middle" font-size="11" font-weight="700" fill="#15803d">未缓存＋输出 −31.5%</text>
+<text x="92" y="207" text-anchor="end" font-size="13" font-weight="500" fill="#475569">Sol 关闭</text>
+<rect x="104" y="191" width="93.2" height="24" rx="3" fill="#2563eb"/>
+<rect x="197.2" y="191" width="234.4" height="24" rx="3" fill="#bfdbfe"/>
+<line x1="197.2" y1="191" x2="197.2" y2="215" stroke="#ffffff" stroke-width="1.5"/>
+<text x="150.6" y="207" text-anchor="middle" font-size="11" font-weight="600" fill="#ffffff">592k</text>
+<text x="314.4" y="207" text-anchor="middle" font-size="11" font-weight="500" fill="#1e3a8a">1,490k</text>
+<text x="438.6" y="207" font-size="12" font-weight="600" fill="#334155">2,082k</text>
+<text x="92" y="241" text-anchor="end" font-size="13" font-weight="600" fill="#0f172a">Sol 开启</text>
+<rect x="104" y="225" width="80.0" height="24" rx="3" fill="#2563eb"/>
+<rect x="184.0" y="225" width="174.8" height="24" rx="3" fill="#bfdbfe"/>
+<line x1="184.0" y1="225" x2="184.0" y2="249" stroke="#ffffff" stroke-width="1.5"/>
+<text x="144.0" y="241" text-anchor="middle" font-size="11" font-weight="600" fill="#ffffff">508k</text>
+<text x="271.4" y="241" text-anchor="middle" font-size="11" font-weight="500" fill="#1e3a8a">1,111k</text>
+<text x="365.8" y="241" font-size="12" font-weight="600" fill="#334155">1,619k</text>
+<rect x="610" y="225" width="126" height="24" rx="12" fill="#dcfce7"/>
+<text x="673" y="241" text-anchor="middle" font-size="11" font-weight="700" fill="#15803d">未缓存＋输出 −14.2%</text>
+</svg>
